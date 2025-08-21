@@ -1,0 +1,255 @@
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="prectic.css">
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-SgOJa3DmI69IUzQ2PVdRZhwQ+dy64/BUtbMJw1MZ8t5HZApcHrRKUc4W0kG879m7"
+      crossorigin="anonymous"
+    />
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-k6d4wzSIapyDyv1kpU366/PK5hCdSbCRGRCMv+eplOQJWyd1fbcAu9OCUj5zNLiq"
+      crossorigin="anonymous"
+    ></script>
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        background-color: #be9999;
+        font-family: Arial, sans-serif;
+      }
+
+      .main {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+      }
+
+      #part1 {
+        width: 26%;
+        position: relative;
+      }
+
+      #part2 {
+        width: 67%;
+        background-color: rgb(0, 255, 247);
+      }
+
+      #text {
+        font-weight: 700;
+        font-size: 40px;
+        position: absolute;
+        left: 10%;
+        top: 30%;
+        color: #000;
+        text-align: center;
+        text-transform: uppercase;
+        font-family: "Courier New", Courier, monospace;
+      }
+      /* #text:hover {
+        color: #fff;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+      font-size: 80px;
+      font-weight: 900;
+    
+      } */
+      #text h1 {
+  font-size: 40px;
+  font-weight: 700;
+  transition: all 0.3s ease-in-out;
+}
+
+      #text h1:hover {
+  color: #fff;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  font-size: 80px;
+  font-weight: 900;
+  transition: all 0.3s ease-in-out;
+}
+
+
+      #home {
+        background-image: url("https://cdn-icons-png.flaticon.com/512/25/25694.png");
+        background-size: cover;
+        width: 50px;
+        height: 50px;
+        border: none;
+        cursor: pointer;
+        display: block;
+      }
+
+      #home:active {
+        opacity: 0.7;
+      }
+
+      #part3 {
+        width: 7%;
+        display: flex;
+        display: inline-block;
+        align-items: center;
+        justify-content: center;
+      }
+
+      #home1 {
+        padding: 50px;
+        height: 100vh;
+        width: 100%;
+        background-color: #fff;
+        color: #000;
+      }
+      #home1 h1{
+        height: 20%;
+        width: 100%;
+        background-color: #fff;
+        color: #000;
+      }
+      #store { 
+        background-image: url("data:image/png;base64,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");
+        background-size: cover;
+        width: 50px;
+        height: 50px;
+        border: none;
+        cursor: pointer;
+        display: block;
+      }
+      .catbried {
+        height: 80%;
+        width: 100%;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: row;
+        margin-top: 20px;
+      }
+      .cat{
+        height: 100%;
+        width: 500px;
+        border: 2px solid black;
+        /* background-color: #000; */
+        margin: 5px;
+        transition: all 0.3s ease-in-out; 
+      }
+      /* .cat :hover {                                         
+        transform: scale(2);
+        transition: all 0.3s ease-in-out;
+      } */
+      .cat:hover {
+  transform: scale(1.2); /* 20% bigger */
+}
+      .cat1 {
+        background-image: url("https://www.boredpanda.com/blog/wp-content/uploads/2023/04/642fe923cddc7_unique-cat-breeds.jpg");
+        background-size: cover;
+      }
+      .cat2 {
+        background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4kwG4Go7kTtC5GnEpni4v1VXiLDsDyPJ1vQ&s");
+        background-size: cover;
+      }
+      .cat3 {
+        background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBI0jJzYGdxumyEgD2DXo3P8LH4b02Sx2QGw&s");
+        background-size: cover;
+      }
+      .cat4 {
+        background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR542Cfv-6nuPlKIAPcKilcdx7OPqLHMiS4kw&s");
+        background-size: cover;
+      }
+    
+      .catnamebox {
+        height: 20%;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: row;
+      }
+      .catname {
+        height: 100%;
+        width: 500px;
+        border: 2px solid black;
+        /* background-color: #000; */
+        margin: 5px;
+      }
+    </style>
+  </head>
+  <body>                                          
+    <div class="main">
+      <div id="part1">
+        <div id="text">
+          <h1>
+            sigma cat <br />
+            #catlover </br> #billla
+          </h1>
+        </div>
+      </div>
+      <div id="part2" class="d-flex justify-content-center align-items-center"> 
+        <img
+          style="background-color: burlywood;"
+          src="https://media.npr.org/assets/img/2023/12/12/gettyimages-1054147940-627235e01fb63b4644bec84204c259f0a343e35b.jpg?s=1100&c=50&f=jpeg"
+          alt="sigma cat"
+          height="100%"
+          width="100%"
+        />
+      </div>
+      <div id="part3">
+        <a href="#home1" id="home" aria-label="Scroll to menu">menu</a>
+        <a href="#store1" id="store" aria-label="Scroll to store"></a>
+      </div>
+    </div>
+
+    <section id="home1" style="margin-bottom: 200px;">
+      <h1>Welcome to Menu</h1>
+    <div class="catbried">
+      <div class="cat cat1"></div>
+      <div class="cat cat2"></div>
+      <div class="cat cat3"></div>
+      <div class="cat cat4"></div>
+    </div>
+    <div class="catnamebox">
+      <div class="catname catname1"><h1>billa1</h1></div>
+      <div class="catname catname2"><h1>billa2</h1></div>
+      <div class="catname catname3"><h1>billa3</h1></div>
+      <div class="catname catname4"><h1>billa4</h1></div>
+    </div>
+    </section>
+    <section id="store1">
+      <nav class="nav">  <h1>Welcome to store</h1></nav>
+      <div class="catshop1">
+        <div class="catop"></div>
+        <div class="catop"></div>
+        <div class="catop"></div>
+        <div class="catop"></div>
+        <div class="catop"></div>
+        <div class="catop"></div>
+        <div class="catop"></div>
+        <div class="catop"></div>
+        <div class="catop"></div>
+        <div class="catop"></div>
+
+      </div>
+    
+
+
+    
+    </section>
+  </body>
+</html>
+

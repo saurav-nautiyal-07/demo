@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Scroll Page</title>
+ <style> 
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: #007bff;
+  }
+  .btnbox {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: white;
+  }
+  .btn-primary {
+    background-color: white;
+    color: #007bff;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+  }
+  .Feature {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: #f8f9fa;
+    color: #333;
+  }
+ </style>
+</head>
+<body>
+
+ <section class="btnbox">
+  <h1>Welcome to our page</h1>
+  <a href="#Feature" class="btn btn-primary">Go to content</a>
+ </section>
+
+ <section id="Feature" class="Feature">
+  <h2>Welcome to our channel</h2>
+  <p>
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis aspernatur...
+  </p>
+ </section>
+
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Slide Animation on Click</title>
+  <style>
+    .container {
+      width: 300px;
+      margin: 20px auto;
+    }
+
+    /* Hidden checkbox to control toggle */
+    #toggle {
+      display: none;
+    }
+
+    .button {
+      display: block;                                 
+      padding: 10px 20px;
+      background-color: #007bff;
+      color: white;
+      text-align: center;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    .content {
+      overflow: hidden;
+      max-height: 0;
+      transition: max-height 0.5s ease-out;
+      background-color: #f1f1f1;
+      padding: 0 20px;
+    }
+
+    /* When checkbox is checked, expand the content */
+    #toggle:checked + .button + .content {
+      max-height: 200px; /* Adjust based on content */
+      padding: 10px 20px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <input type="checkbox" id="toggle">
+  <label for="toggle" class="button">Toggle Slide</label>
+  <div class="content">
+    <p>This is the sliding content. It appears and disappears when you click the button.</p>
+  </div>
+</div>
+
+</body>
+</html>

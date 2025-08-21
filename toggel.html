@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Scroll to Feature</title>
+  <style>
+    html {
+      scroll-behavior: smooth; /* Smooth scroll effect */
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    .hero {
+      height: 100vh;
+      background-color: #007bff;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+    }
+
+    .feature-btn {
+      background-color: white;
+      color: #007bff;
+      border: none;
+      padding: 12px 24px;
+      font-size: 16px;
+      border-radius: 5px;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .features {
+      height: 100vh;
+      background-color: #f8f9fa;
+      padding: 50px;
+    }
+
+    h2 {
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Welcome to Our Page</h1>
+    <a href="#features" class="feature-btn">Go to Features</a>
+  </section>
+
+  <!-- Features Section -->
+  <section id="features" class="features">
+    <h2>Our Features</h2>
+    <p>This section lists all the cool features of our product.</p>
+    <ul>
+      <li>Fast performance</li>
+      <li>Responsive design</li>
+      <li>Easy to use</li>
+      <li>Customizable</li>
+    </ul>
+  </section>
+
+</body>
+</html>
